@@ -17,6 +17,8 @@ jobs:
         include:
           - php-version: "8.5"
             experimental: false
+          - php-version: "8.6"
+            experimental: false
     steps:
       - name: "Checkout code"
         uses: "actions/checkout@v7"
