@@ -18,12 +18,12 @@
     "require": {
         "php": ">=8.5.0",
         "mako/framework": "^12.0|^13.0",
-        "sentry/sentry": "^4.34"
+        "sentry/sentry": "^4.40"
     },
     "require-dev": {
-        "monolog/monolog": "^3.12",
-        "phpstan/phpstan": "^2.3",
-        "phpunit/phpunit": "^13.4"
+        "monolog/monolog": "^3.14",
+        "phpstan/phpstan": "^2.4",
+        "phpunit/phpunit": "^13.5"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
